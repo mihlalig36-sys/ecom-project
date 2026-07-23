@@ -1,0 +1,16 @@
+4. FAILURE PLANNING AND RECOVERY
+
+Possible Failures & Solutions:
+
+- Database connection issues → Show friendly error page
+- Out of stock products → Prevent adding to cart
+- Email sending failure → Still complete order, log error
+- Invalid access attempts → Redirect with proper message
+- Form validation errors → Show clear messages to user
+
+Error Handling Strategy:
+- Use Django messages framework
+- Try-except blocks where needed
+- Custom error pages (404, 500)
+- Graceful degradation
+- Session data persistence
